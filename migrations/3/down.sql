@@ -1,0 +1,1 @@
+ALTER TABLE players DROP COLUMN last_click_power_reset;

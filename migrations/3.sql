@@ -1,0 +1,1 @@
+ALTER TABLE players ADD COLUMN last_click_power_reset DATETIME;
